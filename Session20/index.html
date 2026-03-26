@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+        .error-name{
+            color: red;
+        }
+    </style>
+  </head>
+  <body>
+    <h1>QUẢN LÝ DANH MỤC</h1>
+    <input type="text"  id="categoryName" /> <span>Tên danh mục</span> <br />
+     <!-- <h4 class="error-name" >dom</h4> -->
+    <p class="error-name" style="display: none;">tên đã tồn tại</p>
+    <button onclick="addCategory()">Thêm</button> <br>
+
+    <input type="text" id="search" oninput="search()"> <button onclick="searchByName()">tìm kiếm</button>
+    <h2>Danh sách danh mục</h2>
+    <table border="1">
+        <tr>
+            <th>STT</th>
+            <th>Tên danh mục</th>
+            <th>Hành động</th>
+        </tr>
+        <tbody id="list">
+            
+            
+        </tbody>
+    </table>
+     <h6 id="huy">    </h6>
+    <script src="./index.js"></script>
+    <img src="" alt="">
+   
+  </body>
+</html>

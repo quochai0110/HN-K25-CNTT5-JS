@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let obj={
+            a:1
+        }
+        let b={...obj};  // gán địa chỉ ô nhớ obj cho b
+        b.a=10;
+        console.log("obj",obj); /// 
+        /* 
+        
+        CÁC CÁCH CLONE OBJECT 
+        1. toán tử spread operator
+        */
+
+        let student={
+            say: ()=>{
+                console.log("xin chào");
+                
+            }
+        }
+        document.write();
+        // document.getElementById();
+        student.say();
+        let new_obj={
+            a:1,
+            b:2
+        }
+        console.log("key", Object.keys(new_obj));
+        console.log("ket qua", {name:"A",score:20}+20);
+        let numbers =[4,5,6];
+        let result= numbers.reduce((acc, value)=>{
+            return acc+value;
+        },0)
+        console.log("result", result);
+        
+        
+    </script>
+</body>
+</html>

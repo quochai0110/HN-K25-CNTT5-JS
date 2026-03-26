@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <input type="text" /> <button>tìm kiếm</button>
+    <script>
+      let students=[
+        {
+            id:1,
+            name:"hoa"
+        },
+        {
+            id:2,
+            name:"hồng"
+        },
+        {
+            id:3,
+            name:"lan"
+        },
+        {
+            id:4,
+            name:"nhung"
+        },
+        {
+            id:5,
+            name:"vân"
+        }
+      ]
+      let text ="h";
+      /* 
+      
+        1. tạo mảng rỗng
+        2. kiểm tra điều kiện nếu thõa mãn điều kiện thì push vào mảng
+      */
+     let result=[];
+     for (let i = 0; i < students.length; i++) {
+         if(students[i].name.includes(text)){
+            result.push(students[i]);
+         }
+        
+     }
+     console.log("result",result);
+    //  let filter_search= students.filter((item)=>item.includes(text));
+    //  console.log("kết quả", filter_search);
+     
+
+    //  console.log("1111","linh".indexOf("i"));
+     
+    </script>
+  </body>
+</html>

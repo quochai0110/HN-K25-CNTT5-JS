@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="../styles/register.css">
+  </head>
+  <body>
+    <h1>Trang đăng ký</h1>
+    <form action="">
+      <span>Tên người dùng: </span>
+      <input type="text" id="username" /> <br />
+      <p class="error-name"> tên người dùng phải nhiều hơn 2 ký tự</p>
+      <span>Email: </span>
+      <input id="email" type="text" /> <br />
+      <p class="error-email"> Email không đúng định dạng</p>
+      <span>Mật khẩu</span>
+      <input type="text" /> <br />
+      <span>Xác nhận mật khẩu</span>
+      <input type="text" /> <br />
+      <button onclick="register(event)">đăng ký</button>
+    </form>
+    <script src="../js/register.js"></script>
+  </body>
+</html>
